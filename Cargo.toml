@@ -1,5 +1,5 @@
 [package]
-name = "hybrid_search"
+name = "tantivy-rrf-search"
 version = "0.1.0"
 edition = "2021"
 description = "Fast Rust + PyO3 hybrid search engine combining Tantivy BM25 and i8 quantized vectors with RRF"
@@ -10,7 +10,7 @@ keywords = ["search", "bm25", "tantivy", "vector", "pyo3"]
 categories = ["text-processing", "science"]
 
 [lib]
-name = "hybrid_search"
+name = "tantivy-rrf-search"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
