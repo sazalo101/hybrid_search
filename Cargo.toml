@@ -10,7 +10,7 @@ keywords = ["search", "bm25", "tantivy", "vector", "pyo3"]
 categories = ["text-processing", "science"]
 
 [lib]
-name = "tantivy-rrf-search"
+name = "hybrid_search"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
